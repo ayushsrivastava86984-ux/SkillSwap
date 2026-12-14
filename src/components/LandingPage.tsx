@@ -22,8 +22,7 @@ import {
 import { CATEGORY_STYLE, CategoryIllustration } from './CategoryArtwork';
 import { SkillSwapLogo } from './SkillSwapLogo';
 
-// Replace with your actual student roll number before submission
-export const STUDENT_ROLL_NUMBER = 'YOUR_ROLL_NUMBER';
+export const STUDENT_ROLL_NUMBER = '2601070053';
 
 const HERO_ILLUSTRATION_PATH =
   '/src/assets/images/hero_playful_pastel_1797238820003.jpg';
@@ -67,7 +66,17 @@ export function LandingPage({
           className="pointer-events-none absolute bottom-10 -left-20 w-56 h-56 rounded-full bg-[#F5B9CC]/40"
         />
 
-        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-14 lg:pt-16 lg:pb-16">
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-12 lg:pt-8 lg:pb-16">
+          {/* Student Roll Number (visible above the fold) */}
+          <div className="mb-6 sm:mb-8 inline-flex flex-wrap items-center gap-2 rounded-xl bg-[#FFF9E8] border border-[#202124]/20 px-4 py-2.5 text-sm">
+            <span className="font-semibold text-[#5F6368]">
+              Student Roll Number:
+            </span>
+            <span className="font-mono font-extrabold text-[#202124] bg-[#FFFFFF] border border-[#202124]/15 px-2.5 py-0.5 rounded-md tabular-nums">
+              {STUDENT_ROLL_NUMBER}
+            </span>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Copy */}
             <div className="lg:col-span-6 flex flex-col justify-center">
