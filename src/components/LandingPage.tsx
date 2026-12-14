@@ -22,6 +22,7 @@ import {
 import { CATEGORY_STYLE, CategoryIllustration } from './CategoryArtwork';
 import { SkillSwapLogo } from './SkillSwapLogo';
 
+export const STUDENT_NAME = 'Ayush Srivastava';
 export const STUDENT_ROLL_NUMBER = '2601070053';
 
 const HERO_ILLUSTRATION_PATH =
@@ -67,14 +68,22 @@ export function LandingPage({
         />
 
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-12 lg:pt-8 lg:pb-16">
-          {/* Student Roll Number (visible above the fold) */}
-          <div className="mb-6 sm:mb-8 inline-flex flex-wrap items-center gap-2 rounded-xl bg-[#FFF9E8] border border-[#202124]/20 px-4 py-2.5 text-sm">
-            <span className="font-semibold text-[#5F6368]">
-              Student Roll Number:
-            </span>
-            <span className="font-mono font-extrabold text-[#202124] bg-[#FFFFFF] border border-[#202124]/15 px-2.5 py-0.5 rounded-md tabular-nums">
-              {STUDENT_ROLL_NUMBER}
-            </span>
+          {/* Student Details (visible above the fold) */}
+          <div className="mb-6 sm:mb-8 inline-flex flex-wrap items-center gap-x-5 gap-y-2 rounded-xl bg-[#FFF9E8] border border-[#202124]/20 px-4 py-2.5 text-sm">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold text-[#5F6368]">Student Name:</span>
+              <span className="font-bold text-[#202124] bg-[#FFFFFF] border border-[#202124]/15 px-2.5 py-0.5 rounded-md">
+                {STUDENT_NAME}
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold text-[#5F6368]">
+                Student Roll Number:
+              </span>
+              <span className="font-mono font-extrabold text-[#202124] bg-[#FFFFFF] border border-[#202124]/15 px-2.5 py-0.5 rounded-md tabular-nums">
+                {STUDENT_ROLL_NUMBER}
+              </span>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -606,11 +615,19 @@ export function LandingPage({
           </div>
 
           <div className="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex flex-wrap items-center gap-3 text-sm">
-              <span className="text-[#5F6368]">Student Roll Number:</span>
-              <span className="font-mono font-bold text-[#202124] bg-[#FFF9E8] border border-[#202124]/15 px-3 py-1 rounded-md">
-                {STUDENT_ROLL_NUMBER}
-              </span>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-[#5F6368]">Student Name:</span>
+                <span className="font-bold text-[#202124] bg-[#FFF9E8] border border-[#202124]/15 px-3 py-1 rounded-md">
+                  {STUDENT_NAME}
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-[#5F6368]">Student Roll Number:</span>
+                <span className="font-mono font-bold text-[#202124] bg-[#FFF9E8] border border-[#202124]/15 px-3 py-1 rounded-md">
+                  {STUDENT_ROLL_NUMBER}
+                </span>
+              </div>
             </div>
 
             <button
